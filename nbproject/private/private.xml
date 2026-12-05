@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/techlaudo/TechLaudo.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/model/Cliente.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/model/Equipamento.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/model/OrdemServico.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/view/UIStyle.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/view/PainelInicio.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/view/PainelClientes.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/view/PainelEquipamentos.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/view/PainelOrdensServico.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/view/TelaPrincipal.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/dao/Conexao.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/dao/ClienteDAO.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/dao/EquipamentoDAO.java</file>
+            <file>file:/C:/Users/Soneli%20Verônica/Documents/NetBeansProjects/TechLaudo/src/dao/OrdemServicoDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
